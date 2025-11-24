@@ -1,3 +1,5 @@
+<img width="1024" height="1024" alt="Smart Internship Assistant" src="https://github.com/user-attachments/assets/1f3096cf-cd83-4a18-b7a5-79db2e2f9d3a" />
+
 **Smart Internship Assistant
 A Multi-Agent System Built with Google ADK + Gemini for Task Logging, Reporting, Learning & Productivity Analytics**
 
