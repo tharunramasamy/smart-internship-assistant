@@ -1,0 +1,42 @@
+2025-11-24 22:22:27,030 - root - INFO - Running agent 'task_manager' with input: Log that I worked 1 hour on weekly team coordination meeting.
+2025-11-24 22:22:27,033 - root - INFO - Session created for agent 'task_manager' with session_id 'cli_session_task_manager'
+2025-11-24 22:22:27,034 - root - INFO - Runner created for agent 'task_manager'
+2025-11-24 22:22:27,445 - google_adk.google.adk.models.google_llm - INFO - Sending out request, model: gemini-2.0-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2025-11-24 22:22:28,922 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-24 22:22:28,928 - google_adk.google.adk.models.google_llm - INFO - Response received from the model.
+2025-11-24 22:22:28,928 - google_genai.types - WARNING - Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2025-11-24 22:22:29,302 - google_adk.google.adk.models.google_llm - INFO - Sending out request, model: gemini-2.0-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2025-11-24 22:22:30,762 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-24 22:22:30,765 - google_adk.google.adk.models.google_llm - INFO - Response received from the model.
+2025-11-24 22:22:30,769 - root - INFO - Agent 'task_manager' responded with: OK. I've logged 1 hour on the team coordination project for the weekly team coordination meeting.
+
+2025-11-24 22:26:31,739 - root - INFO - Running agent 'task_manager' with input: Log that I worked 2 hours on a Power BI dashboard for sales analysis.
+2025-11-24 22:26:31,742 - root - INFO - Session created for agent 'task_manager' with session_id 'cli_session_task_manager'
+2025-11-24 22:26:31,743 - root - INFO - Runner created for agent 'task_manager'
+2025-11-24 22:26:32,161 - google_adk.google.adk.models.google_llm - INFO - Sending out request, model: gemini-2.0-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2025-11-24 22:26:33,754 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-24 22:26:33,757 - google_adk.google.adk.models.google_llm - INFO - Response received from the model.
+2025-11-24 22:26:33,757 - google_genai.types - WARNING - Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2025-11-24 22:26:34,139 - google_adk.google.adk.models.google_llm - INFO - Sending out request, model: gemini-2.0-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2025-11-24 22:26:35,580 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-24 22:26:35,583 - google_adk.google.adk.models.google_llm - INFO - Response received from the model.
+2025-11-24 22:26:35,588 - root - INFO - Agent 'task_manager' responded with: OK. I've logged 2 hours on the Sales Analysis project for the Power BI dashboard task. Anything else?
+
+2025-11-24 22:26:54,660 - root - INFO - Running agent 'task_manager' with input: Log that I worked 1.5 hours on customer segmentation in Excel.
+2025-11-24 22:26:54,663 - root - INFO - Session created for agent 'task_manager' with session_id 'cli_session_task_manager'
+2025-11-24 22:26:54,664 - root - INFO - Runner created for agent 'task_manager'
+2025-11-24 22:26:55,078 - google_adk.google.adk.models.google_llm - INFO - Sending out request, model: gemini-2.0-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2025-11-24 22:26:57,822 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-24 22:26:57,825 - google_adk.google.adk.models.google_llm - INFO - Response received from the model.
+2025-11-24 22:26:57,825 - google_genai.types - WARNING - Warning: there are non-text parts in the response: ['function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+2025-11-24 22:26:58,198 - google_adk.google.adk.models.google_llm - INFO - Sending out request, model: gemini-2.0-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2025-11-24 22:26:59,363 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-24 22:26:59,366 - google_adk.google.adk.models.google_llm - INFO - Response received from the model.
+2025-11-24 22:26:59,370 - root - INFO - Agent 'task_manager' responded with: OK. I've logged 1.5 hours on customer segmentation in Excel.
+
+2025-11-24 22:27:16,572 - root - INFO - Running agent 'task_manager' with input: Log that I worked 3 hours on DAX measures for sales KPIs.
+2025-11-24 22:27:16,576 - root - INFO - Session created for agent 'task_manager' with session_id 'cli_session_task_manager'
+2025-11-24 22:27:16,577 - root - INFO - Runner created for agent 'task_manager'
+2025-11-24 22:27:16,992 - google_adk.google.adk.models.google_llm - INFO - Sending out request, model: gemini-2.0-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2025-11-24 22:27:17,995 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2025-11-24 22:27:18,192 - root - INFO - Agent 'task_manager' responded with: No response received.
