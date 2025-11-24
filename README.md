@@ -1,9 +1,9 @@
-Smart Internship Assistant
-A Multi-Agent System Built with Google ADK + Gemini for Task Logging, Reporting, Learning & Productivity Analytics
+**Smart Internship Assistant
+A Multi-Agent System Built with Google ADK + Gemini for Task Logging, Reporting, Learning & Productivity Analytics**
 
-1. Overview
+**1. Overview**
 
-Internship students often struggle to:
+**Internship students often struggle to:**
 Track day-to-day internship tasks
 Prepare structured weekly/final internship reports
 Plan learning for tools like Power BI, Excel, Python
@@ -20,11 +20,11 @@ Long-running operations
 Observability (logging)
 Evaluation scenario testing
 
-2. System Capabilities
+****2. System Capabilities****
 
-This multi-agent system includes 4 specialized Gemini-powered agents:
+**This multi-agent system includes 4 specialized Gemini-powered agents:**
 
-1️ Task Manager Agent
+**1️ Task Manager Agent**
 
 Logs internship tasks
 Stores date, project, hours, description
@@ -32,7 +32,7 @@ Provides weekly summaries
 Validates inputs
 Interacts with an in-memory dataset
 
-2️ Report Writer Agent
+**2️ Report Writer Agent**
 
 Converts logged tasks into structured internship report sections
 Auto-detects week
@@ -40,19 +40,19 @@ Falls back to all tasks when needed
 Produces clean, MBA-style writeups
 Uses real data from MemoryBank
 
-3️ Skill Learning Agent
+**3️ Skill Learning Agent**
 
 Creates 7-day learning plans for topics
 Power BI, Python, Excel, Tableau, SQL, etc.
 Day-wise breakdown
 Resource-linked, actionable plan
 
-4️ Analytics Agent (Advanced)
+**4️ Analytics Agent (Advanced)**
 
 Auto-detects week
 Falls back to all tasks
 
-Computes:
+**Computes:**
 
 Total hours
 Active days
@@ -62,11 +62,12 @@ Hours per project
 Gives productivity insights + suggestions
 No more ISO-week questions
 
-3. Architecture
+**3. Architecture**
 
-![alt text](Workflow.png)
+![alt text](Workflow.png) <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/99504613-aeeb-4f33-9692-da3ef28e87ef" />
 
-4. Project File Structure
+
+**4. Project File Structure**
 
 smart-internship-assistant/
 │
@@ -92,7 +93,7 @@ smart-internship-assistant/
 ├── README.md
 
 
-5. Tech Stack & Features
+**5. Tech Stack & Features**
 Google ADK
 
 LlmAgent
@@ -137,7 +138,7 @@ Runner streaming
 
 Thread-based async handling
 
-🔹 Observability
+Observability
 
 Logging enabled:
 
@@ -151,11 +152,11 @@ Final LLM responses
 
 Written to: agent_logs.log
 
-🔹 Evaluation Script
+Evaluation Script
 
 eval/eval_scenarios.py tests the whole pipeline.
 
-6. How to Run
+**6. How to Run**
 Install environment:
 python -m venv .venv
 .venv\Scripts\Activate.ps1
@@ -179,7 +180,7 @@ Agents:
 4) Analytics
 5) Weekly Reporting Demo
 
-7. Evaluation (Automated)
+**7. Evaluation (Automated)**
 
 Run:
 
@@ -198,7 +199,7 @@ Analytics
 
 Outputs are displayed cleanly.
 
-8. Example Workflow
+**8. Example Workflow**
 Log tasks:
 Log that I worked 2 hours on a Power BI dashboard.
 Log that I worked 1.5 hours on customer segmentation.
@@ -215,7 +216,7 @@ Create a 7-day learning plan for Power BI dashboards.
 Analytics:
 Analyze my productivity for this week.
 
-9. Future Scope
+**9. Future Scope**
 
 Export weekly report as PDF
 
@@ -227,11 +228,11 @@ Multi-user workspace
 
 Graph-based analytics dashboard
 
-10. Author
+**10. Author
 
 Tharunbalaaje Ramasamy
 MBA – Business Analytics
 Internship + AI + Data Science Enthusiast
-Created as part of Google Agents Intensive Capstone.
+Created as part of Google Agents Intensive Capstone.**
     
 ![alt text](Workflow.png)
